@@ -1,0 +1,29 @@
+# Archivos de despliegue ignorados por Google Cloud Functions
+.gcloudignore
+.git
+.gitignore
+
+# Entornos virtuales y caché de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secretos y configuración local
+.env
+.env.*
+.env.yaml
+.env.*.yaml
+*credentials*.json
+*service-account*.json
+
+# Documentación, datos de ejemplo, tests y editores
+README.md
+returns.csv
+tests/
+.vscode/
+.idea/
