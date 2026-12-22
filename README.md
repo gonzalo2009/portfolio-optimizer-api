@@ -4,7 +4,7 @@ API para la optimización de portafolios de inversión construida en **Python** 
 
 ## Método de optimización
 
-Se utiliza el método de Markowitz para la optimización de portafolios con métrica de riesgo Volatilidad anualizada.
+Se utiliza el modelo de Markowitz (Media-Varianza) con métrica de riesgo volatilidad anualizada (vol) y criterio de optimalidad de maximización del retorno esperado sujeto a volatilidad máxima.
 
 
 Formulación del problema:
