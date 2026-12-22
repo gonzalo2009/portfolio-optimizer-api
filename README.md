@@ -19,4 +19,4 @@ Sujeto a las restricciones:
 - **Totalmente invertido:** $\sum_{i=1}^{N} w_i = 1$
 - **Solo posiciones largas y peso máximo por activo:** $0 \le w_i \le$ `max_weight`
 
-El método fue elegido por su simplicidad y eficiencia ya que al ser una frontera convexa permite encontrar el óptimo global con un bajo costo computacional. Además, permite incorporar restricciones de manera sencilla y es uno de los métodos más utilizados en la industria financiera para la optimización de portafolios.
+El método fue elegido por su simplicidad y eficiencia ya que al ser una frontera convexa permite encontrar el óptimo global con un bajo costo computacional. Además permite incorporar restricciones de manera sencilla y es uno de los métodos más utilizados en la industria financiera para la optimización de portafolios.
